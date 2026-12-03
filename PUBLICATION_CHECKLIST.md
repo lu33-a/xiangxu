@@ -6,7 +6,7 @@
 - [x] 明确确认 README 中的亲密起源与纪念文字按原文公开
 - [ ] 逐段审阅 README 与纪念文字
 - [x] 核对所有公开内容不含账号凭据、服务器信息或真实通信材料
-- [ ] 完成第一轮相邻工作检索并补入 `RELATED_WORK.md`
+- [x] 完成第一轮相邻工作检索并补入 `RELATED_WORK.md`
 - [x] 代码许可证加入 PolyForm Noncommercial 1.0.0 原文
 - [x] 文档许可证加入 CC BY-NC 4.0 声明
 - [ ] 创建 `CITATION.cff`
